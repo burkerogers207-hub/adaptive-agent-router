@@ -1,0 +1,67 @@
+[
+  {
+    "lambda_cost": 0.0,
+    "mean_quality": 0.8458,
+    "cost_per_query_usd": 0.002752,
+    "latency_p95_ms": 2725.2,
+    "arm_distribution": {
+      "cheap_direct": 17,
+      "strong_direct": 262,
+      "rag_cheap": 72,
+      "rag_strong": 481,
+      "tool_agent": 368
+    }
+  },
+  {
+    "lambda_cost": 0.15,
+    "mean_quality": 0.8104,
+    "cost_per_query_usd": 0.001952,
+    "latency_p95_ms": 2451.9,
+    "arm_distribution": {
+      "cheap_direct": 51,
+      "strong_direct": 241,
+      "rag_cheap": 207,
+      "rag_strong": 264,
+      "tool_agent": 437
+    }
+  },
+  {
+    "lambda_cost": 0.35,
+    "mean_quality": 0.7598,
+    "cost_per_query_usd": 0.001228,
+    "latency_p95_ms": 2229.6,
+    "arm_distribution": {
+      "cheap_direct": 99,
+      "strong_direct": 156,
+      "rag_cheap": 386,
+      "rag_strong": 119,
+      "tool_agent": 440
+    }
+  },
+  {
+    "lambda_cost": 0.7,
+    "mean_quality": 0.7108,
+    "cost_per_query_usd": 0.00054,
+    "latency_p95_ms": 1682.4,
+    "arm_distribution": {
+      "cheap_direct": 174,
+      "strong_direct": 34,
+      "rag_cheap": 542,
+      "rag_strong": 21,
+      "tool_agent": 429
+    }
+  },
+  {
+    "lambda_cost": 1.2,
+    "mean_quality": 0.7062,
+    "cost_per_query_usd": 0.000422,
+    "latency_p95_ms": 1613.3,
+    "arm_distribution": {
+      "cheap_direct": 246,
+      "strong_direct": 10,
+      "rag_cheap": 523,
+      "rag_strong": 7,
+      "tool_agent": 414
+    }
+  }
+]
